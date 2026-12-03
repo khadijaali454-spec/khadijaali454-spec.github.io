@@ -5,7 +5,7 @@
 window.SITE_CONFIG = {
   /* GitHub profile, e.g. "https://github.com/your-username".
      Leave empty ("") to hide every GitHub link. */
-  github: "",
+  github: "https://github.com/khadijaali454-spec",
 
   /* CV download. Put the PDF in assets/ and write its file name,
      e.g. "Khadija_Ali_CV.pdf". Leave empty to hide every CV button. */
